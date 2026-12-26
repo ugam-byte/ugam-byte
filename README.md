@@ -1,41 +1,36 @@
-
 # Uma Gambhir
 
 **Biomedical Engineering · Boston University**  
 Boston, MA & New York, NY
 
-I am a biomedical engineering undergraduate interested in
-the intersection of medicine, engineering and space exploration.
+I am a biomedical engineering undergraduate interested in biomedical
+instrumentation, medical devices, computational modeling and space medicine.
 
-My interests span biomedical instrumentation, computational
-modeling, biomaterials and the development of technologies
-that extend human capabilities.
+I currently serve as Life Detection Co-Lead for the Boston University
+Mars Rover Club, working across mechanical design, electrical systems
+and biochemical analysis.
 
-I approach engineering through an iterative process of
-research, design, experimentation and refinement.
+## Selected Projects
 
----
+### Rover Life Detection System
+Design and development of automated instrumentation for the detection
+of biosignatures in soil samples.
 
-## Current Work
+### Adaptive Pediatric Therapy Toy
+Design, fabrication and testing of an interactive assistive device
+for pediatric motor rehabilitation.
 
-- Life Detection — Boston University Mars Rover Club
-- Independent research in nanostructured radiation shielding
-- Near-infrared vascular imaging and real-time projection
+### Structural Truss Optimization
+Geometric optimization and finite element analysis of an acrylic
+truss using ANSYS Workbench.
 
-## Selected Engineering Projects
-
-| Project | Focus |
-|---|---|
-| Automated Life Detection System | Biomedical instrumentation, embedded systems and spectroscopy |
-| Adaptive Pediatric Therapy Toy | Mechatronics, assistive technology and sensor characterization |
-| Structural Truss Optimization | Finite element analysis and mechanical design |
-| Nanostructured Radiation Shielding | Computational physics and Monte Carlo simulation |
-| Near-Infrared Vein Finder | Biomedical optics and computer vision |
-| ECG Signal Analysis | Physiological signal processing and statistical analysis |
+### Nanostructured Radiation Shielding
+Independent exploration of radiation-resistant materials using
+Geant4 Monte Carlo simulations. *In development.*
 
 ## Technical Skills
 
-**Programming & Data Analysis**  
+**Programming**  
 Python · MATLAB · C++ · R
 
 **Design & Simulation**  
@@ -44,7 +39,8 @@ Fusion 360 · Onshape · ANSYS Workbench · KiCad · Geant4
 **Fabrication & Electronics**  
 CNC Machining · 3D Printing · Soldering · Arduino · Circuit Design
 
-**Research Interests**  
-Space Medicine · Biomedical Optics · Biomaterials · Medical Devices
+## Research Interests
+
+Biomedical Optics · Biomaterials · Space Medicine · Medical Devices
 
 ---
